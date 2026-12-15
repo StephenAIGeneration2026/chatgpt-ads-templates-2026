@@ -1,0 +1,18 @@
+# ChatGPT Ads Templates & Context Hints (2026)
+
+A curated open index of free copy-paste ChatGPT Ads templates, plain-English **Context Hints** (up to 2,000 per ad group), verified 2026 character limits (**16–24 rec. / 50 max** headline, **32–48 rec. / 100 max** description), and daily video teardowns from **[chatgptadstemplates.com](https://chatgptadstemplates.com/)**.
+
+## Core Guides & Free Tools
+- [Homepage & 2026 ChatGPT Ads Specs](https://chatgptadstemplates.com/)
+- [15 Copy-Paste Context Hint Templates by Niche](https://chatgptadstemplates.com/context-hints-templates.html)
+- [High-Converting Ad Copy Examples & Live Character Counter](https://chatgptadstemplates.com/ad-copy-examples.html)
+- [Single-Image (1:1 & 16:9) & Multi-Image Carousel Specs](https://chatgptadstemplates.com/image-carousel-specs.html)
+- [Shopify Product Feed & Carousel Optimization Checklist](https://chatgptadstemplates.com/shopify-product-feed-guide.html)
+- [Daily Video Teardowns Blog](https://chatgptadstemplates.com/blog.html)
+
+## Daily Video Guides & Niche Packs
+<!-- DAILY_GUIDES_LIST -->
+- **Dec 15, 2026** — [Shopify Skincare ChatGPT Ad Teardown: 3 Ready-to-Copy Cards & Context Hints (2026)](https://chatgptadstemplates.com/blog/chatgpt-ads-shopify-skincare-teardown.html) — Full 47s video teardown and 3 verified skincare ChatGPT Ad templates with Context Hints.
+
+---
+*Independent educational and marketing resource. Not affiliated with, endorsed by, or sponsored by OpenAI.*
