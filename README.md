@@ -12,6 +12,7 @@ A curated open index of free copy-paste ChatGPT Ads templates, plain-English **C
 
 ## Daily Video Guides & Niche Packs
 <!-- DAILY_GUIDES_LIST -->
+- **Dec 18, 2026** — [ChatGPT Ads Templates for HVAC & Roofing Leads: High-Intent Local Templates (2026)](https://chatgptadstemplates.com/blog/chatgpt-ads-templates-for-hvac-roofing.html) — Show up when homeowners ask ChatGPT why their AC blows warm air or how much a roof repair costs with flat-rate trust copy.
 - **Dec 16, 2026** — [ChatGPT Ads Templates for Dentists & Local Clinics: Copy-Paste Headlines & Context Hints (2026)](https://chatgptadstemplates.com/blog/chatgpt-ads-templates-for-dentists.html) — Capture patients asking ChatGPT about tooth sensitivity, clear aligners, and emergency dental care with 3 trust-first templates.
 - **Dec 15, 2026** — [Shopify Skincare ChatGPT Ad Teardown: 3 Ready-to-Copy Cards & Context Hints (2026)](https://chatgptadstemplates.com/blog/chatgpt-ads-shopify-skincare-teardown.html) — Full 47s video teardown and 3 verified skincare ChatGPT Ad templates with Context Hints.
 
