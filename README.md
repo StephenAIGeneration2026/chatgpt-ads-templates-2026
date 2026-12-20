@@ -12,6 +12,7 @@ A curated open index of free copy-paste ChatGPT Ads templates, plain-English **C
 
 ## Daily Video Guides & Niche Packs
 <!-- DAILY_GUIDES_LIST -->
+- **Dec 21, 2026** — [ChatGPT Ads Context Hints for Real Estate & Mortgage Brokers: Copy-Paste Pack (2026)](https://chatgptadstemplates.com/blog/chatgpt-ads-context-hints-real-estate.html) — Capture first-time homebuyers asking ChatGPT about closing costs, mortgage rates, and neighborhood comparisons.
 - **Dec 20, 2026** — [ChatGPT Ads Templates for Online Courses & Coaching: High-Intent Learning Prompts (2026)](https://chatgptadstemplates.com/blog/chatgpt-ads-templates-online-courses.html) — Meet learners asking ChatGPT for study roadmaps, SQL portfolios, and certification plans with outcome-led course ad cards.
 - **Dec 19, 2026** — [ChatGPT Ads Carousel Templates for Shopify Apparel Brands: 4-6 Card Playbook (2026)](https://chatgptadstemplates.com/blog/chatgpt-ads-carousel-shopify-apparel.html) — Turn fabric, fit, and travel-packing prompts into high-CTR 4-6 card Shopify apparel carousels linking to one curated collection.
 - **Dec 18, 2026** — [ChatGPT Ads Templates for HVAC & Roofing Leads: High-Intent Local Templates (2026)](https://chatgptadstemplates.com/blog/chatgpt-ads-templates-for-hvac-roofing.html) — Show up when homeowners ask ChatGPT why their AC blows warm air or how much a roof repair costs with flat-rate trust copy.
