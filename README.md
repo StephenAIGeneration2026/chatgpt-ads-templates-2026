@@ -12,6 +12,7 @@ A curated open index of free copy-paste ChatGPT Ads templates, plain-English **C
 
 ## Daily Video Guides & Niche Packs
 <!-- DAILY_GUIDES_LIST -->
+- **Dec 23, 2026** — [ChatGPT Ads Templates for Pet Brands & Dog Products: Copy-Paste Shopify Cards (2026)](https://chatgptadstemplates.com/blog/chatgpt-ads-templates-pet-brands.html) — Reach pet owners researching orthopedic dog beds, sensitive-stomach treats, and no-pull harnesses with warm, helpful copy.
 - **Dec 21, 2026** — [ChatGPT Ads Context Hints for Real Estate & Mortgage Brokers: Copy-Paste Pack (2026)](https://chatgptadstemplates.com/blog/chatgpt-ads-context-hints-real-estate.html) — Capture first-time homebuyers asking ChatGPT about closing costs, mortgage rates, and neighborhood comparisons.
 - **Dec 20, 2026** — [ChatGPT Ads Templates for Online Courses & Coaching: High-Intent Learning Prompts (2026)](https://chatgptadstemplates.com/blog/chatgpt-ads-templates-online-courses.html) — Meet learners asking ChatGPT for study roadmaps, SQL portfolios, and certification plans with outcome-led course ad cards.
 - **Dec 19, 2026** — [ChatGPT Ads Carousel Templates for Shopify Apparel Brands: 4-6 Card Playbook (2026)](https://chatgptadstemplates.com/blog/chatgpt-ads-carousel-shopify-apparel.html) — Turn fabric, fit, and travel-packing prompts into high-CTR 4-6 card Shopify apparel carousels linking to one curated collection.
