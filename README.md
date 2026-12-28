@@ -12,6 +12,7 @@ A curated open index of free copy-paste ChatGPT Ads templates, plain-English **C
 
 ## Daily Video Guides & Niche Packs
 <!-- DAILY_GUIDES_LIST -->
+- **Dec 29, 2026** — [ChatGPT Ads Templates for Home, Bedding & Non-Toxic Kitchen Brands (2026)](https://chatgptadstemplates.com/blog/chatgpt-ads-templates-home-kitchen-dtc.html) — Convert shoppers asking ChatGPT about PFAS-free cookware, cooling percale sheets, and induction-ready pans.
 - **Dec 28, 2026** — [ChatGPT Ads Templates for Fintech, Bookkeeping & CPA Firms: High-Trust Copy (2026)](https://chatgptadstemplates.com/blog/chatgpt-ads-templates-fintech-accounting.html) — Reach founders and households asking ChatGPT about S-Corp taxes, business credit cards, and zero-based monthly budgets.
 - **Dec 27, 2026** — [ChatGPT Ads Templates for Travel Gear & Carry-On Luggage Brands (2026)](https://chatgptadstemplates.com/blog/chatgpt-ads-templates-travel-luggage.html) — Show up inside millions of ChatGPT trip-planning and packing-list conversations with ultra-clean carry-on and travel gear copy.
 - **Dec 26, 2026** — [ChatGPT Ads Templates for Home Office & Ergonomic Gear: 2026 Swipe File](https://chatgptadstemplates.com/blog/chatgpt-ads-templates-home-office-ergonomics.html) — Capture remote workers asking ChatGPT how to fix lower back pain, hide desk cables, and upgrade standing desk setups.
