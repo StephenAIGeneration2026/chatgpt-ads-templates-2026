@@ -12,6 +12,7 @@ A curated open index of free copy-paste ChatGPT Ads templates, plain-English **C
 
 ## Daily Video Guides & Niche Packs
 <!-- DAILY_GUIDES_LIST -->
+- **Jan 2, 2027** — [ChatGPT Ads Templates for Business Law, Estate & Trademark Firms (2026)](https://chatgptadstemplates.com/blog/chatgpt-ads-templates-legal-immigration-services.html) — Write calm, authoritative, compliant ChatGPT Ads for trademark filings, LLC formations, and family estate planning.
 - **Jan 1, 2027** — [ChatGPT Ads Templates for Solar, Insulation & Home Improvement Leads (2026)](https://chatgptadstemplates.com/blog/chatgpt-ads-templates-solar-home-improvement.html) — Capture homeowners calculating solar payback periods, heat-pump rebates, and energy-bill savings with clean utility-first copy.
 - **Dec 31, 2026** — [ChatGPT Ads Templates for Shopify Apps & E-Commerce Agencies (2026)](https://chatgptadstemplates.com/blog/chatgpt-ads-templates-shopify-apps-agencies.html) — Reach Shopify store owners asking ChatGPT how to cut return rates, lift AOV, and speed up store checkout conversions.
 - **Dec 30, 2026** — [ChatGPT Ads Templates for Developer Tools, Hosting & Cloud SaaS (2026)](https://chatgptadstemplates.com/blog/chatgpt-ads-templates-dev-tools-cloud.html) — Write zero-fluff technical headlines and Context Hints that engineers actually respect when debugging cloud and database stacks.
